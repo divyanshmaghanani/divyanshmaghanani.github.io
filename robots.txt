@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://divyanshmaghanani.github.io/sitemap.xml
